@@ -1,0 +1,8 @@
+HI_k3_H_all_electron
+HI_k3_all_GTH
+HI_k2_even_mesh_H_all_electron
+AuH_k3_H_all_electron
+LiI_rocksalt_k3_Li_all_electron
+GaAs_zincblende_k3_all_GTH
+GaAs_skewed_cell_35deg_k3_all_GTH
+HI_molecule_gamma_point_H_all_electron
